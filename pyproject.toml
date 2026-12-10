@@ -1,0 +1,20 @@
+[project]
+name = "artelus-utils"
+version = "0.1.0"
+description = "Utils to convert Artelus HTML reports to PDF, parse data into a dataframe"
+readme = "README.md"
+authors = [
+    { name = "erikvw", email = "ew2789@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
+
+[project.scripts]
+artelus = "artelus_utils:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
